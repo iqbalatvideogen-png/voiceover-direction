@@ -1,0 +1,12 @@
+{
+  "_comment": "Save as voice/pronunciation.json. Whole-word aliases substituted by elevenlabs_tts.py before sending. Keep the script spelling for captions.",
+  "case_sensitive": false,
+  "aliases": {
+    "Nguyen": "Win",
+    "LaTeX": "lay-tech",
+    "Euler": "Oiler",
+    "SQL": "sequel",
+    "km/h": "kilometres per hour",
+    "e.g.": "for example"
+  }
+}

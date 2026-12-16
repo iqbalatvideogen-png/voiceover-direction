@@ -1,0 +1,13 @@
+# Save as voice/narration.tagged.txt. Lines starting with # are comments and are never sent.
+# voice: <name> (<voice id>)  model: eleven_v3  stability: 0.5  similarity: 0.75  seed: 4127
+# Rules: a [Bxx] line starts a beat. Audio tags in [brackets] go right before the words where emotion changes.
+# [pause 1.2s] on its own line inserts exact silence (not sent to the model). CAPS = one stressed word.
+[B01]
+[curious] Here is a question nobody at the factory could answer. [short pause] Why did the second machine... keep running?
+[pause 0.6s]
+[B02]
+[matter-of-fact] Both were built from the same drawings, in the same year, by the same crew.
+[serious] [slows down] And only ONE of them is still working.
+[pause 1.0s]
+[B03]
+[thoughtful] To see why, we have to start with something small. [softly] A single bolt.
